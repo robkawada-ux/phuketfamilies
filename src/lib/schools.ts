@@ -226,7 +226,7 @@ const SCHOOL_ENTRIES: School[] = [
     founded: 2025,
     ageRange: "Ages 2 to 13",
     languageOfInstruction: "English",
-    feeRange: "238,000 to 394,500 THB/year",
+    feeRange: "240,000 to 360,000 THB/year",
     description: "Prasan Gateway International School opened in February 2025 in Chalong, near Robinson Chalong, making it one of the newest schools on the island.\n\nIt follows the English National Curriculum with the International Early Years and International Primary Curriculum, and runs a Chinese immersion programme alongside English-medium teaching, with English language support for children who need it. Classes are typically around 16 children.\n\nPGIS currently teaches from nursery to lower secondary, so families should ask how far up the school will grow.",
   },
   {

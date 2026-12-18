@@ -126,6 +126,38 @@ export const SCHOOL_CALENDARS: SchoolCalendar[] = [
     caveat: "Kajonkiet also has a short half term from 28 to 31 May 2027.",
   },
   {
+    name: "Prasan Gateway International School (PGIS)",
+    schoolSlug: "prasan-gateway-international-school",
+    style: "british",
+    sourceUrl: "https://www.pgisphuket.com",
+    sourceLabel: "PGIS 2026/27 school breaks, sent to us by the school on 18 December 2026",
+    lastVerified: "2026-12-18",
+    confidence: "verified",
+    termStart: "2026-08-24",
+    termEnd: "2027-06-25",
+    breaks: [
+      {
+        window: "winter-2026",
+        start: "2026-12-14",
+        end: "2027-01-04",
+        note: "Monday 4 January is a staff inset day. Students return on Tuesday 5 January.",
+      },
+      {
+        window: "spring-2027",
+        start: "2027-02-15",
+        end: "2027-02-21",
+        note: "Back to school on Monday 22 February.",
+      },
+      {
+        window: "songkran-2027",
+        start: "2027-04-05",
+        end: "2027-04-18",
+        note: "Back to school on Monday 19 April.",
+      },
+    ],
+    caveat: "PGIS also has a long weekend from 3 to 6 June 2027, back on Monday 7 June.",
+  },
+  {
     name: "HeadStart International School",
     schoolSlug: "headstart-international-school",
     style: "british",

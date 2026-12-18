@@ -98,7 +98,6 @@ const NOT_YET: { name: string; slug: string; why: string }[] = [
   { name: "Oak Meadow", slug: "oak-meadow-international-school", why: "its calendar is in the parent portal, not on the public site" },
   { name: "QSI Phuket", slug: "qsi-international-school-of-phuket", why: "its calendar is a PDF we could not open" },
   { name: "Lighthouse", slug: "lighthouse-international-school-phuket", why: "its calendars are published as images" },
-  { name: "PGIS", slug: "prasan-gateway-international-school", why: "its calendar is published as an image" },
   { name: "RIS Phuket", slug: "ruamrudee-international-school-phuket", why: "its calendar page shows single events, not the breaks" },
   { name: "Glenalmond Phuket", slug: "glenalmond-phuket-international-school", why: "its calendar is a PDF we could not open" },
 ];

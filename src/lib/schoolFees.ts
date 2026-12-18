@@ -81,7 +81,23 @@ export interface SchoolFees {
 
 // Phuket schools' own fee schedules go here once read, per year group.
 // Until a school is added, its page shows the indicative feeRange from schools.ts.
-export const schoolFees: Record<string, SchoolFees> = {};
+export const schoolFees: Record<string, SchoolFees> = {
+  "prasan-gateway-international-school": {
+    status: "published",
+    feeYear: "2026/27",
+    sourceUrl: "https://www.pgisphuket.com",
+    verified: "2026-12-18",
+    rows: [
+      { label: "Pre-K (2 years)", stage: "early-years", annual: 240000 },
+      { label: "K1 to K2 (3 to 5 years)", stage: "early-years", annual: 260000 },
+      { label: "Year 1 to 3 (5 to 8 years)", stage: "primary", annual: 310000 },
+      { label: "Year 4 to 5 (8 to 10 years)", stage: "primary", annual: 320000 },
+      { label: "Year 6 to 7 (10 to 12 years)", stage: "lower-secondary", annual: 340000 },
+      { label: "Year 8 (12 to 13 years)", stage: "lower-secondary", annual: 360000 },
+    ],
+    note: "Figures sent to us by the school on 18 December 2026. The school also lists a discounted price 30% lower for each year group, for example 217,000 a year for Year 1 to 3. Ask PGIS who qualifies and until when.",
+  },
+};
 
 /** Schools checked that publish no fee figures at all. */
 export const feesOnEnquiry: Record<string, { checked: string; detail: string }> = {};
